@@ -1,10 +1,10 @@
 {
   "format": 3,
-  "generatedAt": "2026-11-30T05:59:57.789Z",
+  "generatedAt": "2026-12-01T14:06:22.230Z",
   "generator": {
     "actionVersion": "1.2.11",
     "integrationsVersion": "2.4.5",
-    "sourceSha": "615a978ac5a793addfbb1e9be0ab855bda5cf408"
+    "sourceSha": "c62740afcd9d41c9696651f59b4dadcc23de2ef7"
   },
   "adapters": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "name": "last-fm",
-      "status": "succeeded"
+      "status": "failed"
     },
     {
       "name": "pocket-casts",
@@ -48,9 +48,5 @@
       "status": "skipped"
     }
   ],
-  "v2Files": {
-    "last-fm-music/yearly/top-albums/2026.json": "46f77d421c19723ccb5a8c52f0c21f06e9f042331f3c84aae7d80d46256c81d6",
-    "last-fm-music/yearly/top-artists/2026.json": "2b848655e41cd0411830e3ab0919dadd7c24ec7756111389b0064bd80c62ec65",
-    "last-fm-music/yearly/top-tracks/2026.json": "2924ec92eca4f9a5ba4b1b577427af769cc2cbea4128cb35c462a1579dcb49cf"
-  }
+  "v2Files": {}
 }
